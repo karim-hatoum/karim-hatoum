@@ -1,6 +1,6 @@
 # Karim Hatoum
 
-Backend and AI engineer.
+AI Backend engineer.
 
 I'm curious about how people think, and that's where everything I build begins. Before anything else, I picture the person who'll be using it. Maybe it's a grandma picking out pyjamas for the newest member of the family, a shop owner wrapping up a long day, or a student hoping to afford the next semester. If it feels effortless to them, I've done my job.
 
